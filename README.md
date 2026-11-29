@@ -2,6 +2,8 @@
 
 Search, preview, copy, paste, and download memes from [Memehub](https://meme.lth.so) directly inside Raycast.
 
+![Memehub for Raycast demo](./docs/demo.jpg)
+
 ## Commands
 
 - **Search Memes**: Dense grid view for searching and using image, GIF, audio, and text memes with cursor pagination and filters.
