@@ -1,0 +1,128 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "memehub",
+  "title": "Memehub",
+  "description": "Search and use memes from Memehub (meme.lth.so)",
+  "icon": "extension-icon.png",
+  "author": "noeulnight",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "categories": [
+    "Fun"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "search-memes",
+      "title": "Search Memes",
+      "subtitle": "Memehub",
+      "description": "Search, copy, paste, and download memes from meme.lth.so",
+      "mode": "view"
+    },
+    {
+      "name": "browse-tags",
+      "title": "Browse Tags",
+      "subtitle": "Memehub",
+      "description": "Browse Memehub tags and search memes by tag",
+      "mode": "view"
+    },
+    {
+      "name": "browse-packs",
+      "title": "Browse Packs",
+      "subtitle": "Memehub",
+      "description": "Browse Memehub packs and view memes in each pack",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Primary Action",
+      "description": "Action triggered when pressing Enter on a meme",
+      "default": "copy",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "gridColumns",
+      "type": "dropdown",
+      "required": false,
+      "title": "Grid Columns",
+      "description": "Number of columns displayed in the meme grid",
+      "default": "8",
+      "data": [
+        {
+          "title": "4 Columns",
+          "value": "4"
+        },
+        {
+          "title": "5 Columns",
+          "value": "5"
+        },
+        {
+          "title": "6 Columns",
+          "value": "6"
+        },
+        {
+          "title": "7 Columns",
+          "value": "7"
+        },
+        {
+          "title": "8 Columns",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "name": "showTitles",
+      "type": "checkbox",
+      "required": false,
+      "title": "Show Titles",
+      "label": "Display titles below meme tiles",
+      "description": "Hide titles under meme tiles to fit more rows on screen",
+      "default": false
+    },
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Memehub Base URL",
+      "description": "Base URL of the Memehub instance",
+      "placeholder": "https://meme.lth.so",
+      "default": "https://meme.lth.so"
+    }
+  ],
+  "tools": [],
+  "dependencies": {
+    "@raycast/api": "^2.14.1",
+    "@raycast/utils": "^2.2.7"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "eslint": "^10.13.0",
+    "prettier": "^3.9.10",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
