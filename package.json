@@ -3,7 +3,7 @@
   "name": "memehub",
   "title": "Memehub",
   "description": "Search and use memes from Memehub (meme.lth.so)",
-  "icon": "extension-icon.png",
+  "icon": "memehub-icon.png",
   "author": "noeulnight",
   "platforms": [
     "Windows",
